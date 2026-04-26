@@ -1,0 +1,19 @@
+{
+  "name": "White Knight Diner",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to White Knight Diner. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+1 314-621-5949",
+  "address": "1801 Olive Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#c2ea91",
+    "accent": "#15188a"
+  },
+  "recommended_domain": "whiteknightdiner.us",
+  "template": "bold"
+}
